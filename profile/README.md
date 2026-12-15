@@ -24,6 +24,10 @@ inputs back to R. You need both:
 panels, the message with cli's markup on one side and the backtrace on the
 other. It uses the error data that xeus-r sends.
 
+**Progress (design only):** [jupyterlab-r-progress](https://github.com/r-jupyter/jupyterlab-r-progress)
+will show the progress of R code on the running cell and in the status bar,
+rather than as text bars in its output.
+
 **Experiments:** [jupyter.widgets.base](https://github.com/r-jupyter/jupyter.widgets.base),
 [jupyter.widgets.controls](https://github.com/r-jupyter/jupyter.widgets.controls) and
 [jupyter.widgets.generate](https://github.com/r-jupyter/jupyter.widgets.generate): Jupyter widgets
