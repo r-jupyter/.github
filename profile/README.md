@@ -11,6 +11,14 @@ Nothing here is released yet. Most of it needs xeus-r 0.12.0.
 representations, publishes display data and opens comms. The kernel works
 without it; the packages below build on it.
 
+**Everything at once:** [jupyter](https://github.com/r-jupyter/jupyter) attaches
+the r-jupyter packages with `library(jupyter)`, as tidyverse does, and
+`jupyter_sitrep()` says which features work in the notebook and how to install
+what is missing. [jupyterlab-r](https://github.com/r-jupyter/jupyterlab-r)
+installs every extension in one line, where JupyterLab runs. Extensions tell
+R what they support through
+[jupyterlab-frontend-capabilities](https://github.com/r-jupyter/jupyterlab-frontend-capabilities).
+
 **htmlwidgets:** leaflet maps, DT tables and other
 [htmlwidgets](https://www.htmlwidgets.org/) as live widgets that can send
 inputs back to R. You need both:
@@ -33,9 +41,22 @@ without writing to its output. You need both:
 - [jupyterlab-r-notifications](https://github.com/r-jupyter/jupyterlab-r-notifications), the
   JupyterLab extension that shows them.
 
+**Status bar:** `status_item("Fitting")` from R shows an item in JupyterLab's
+status bar, and updates it while the code runs. You need both:
+
+- [jupyter.statusbar](https://github.com/r-jupyter/jupyter.statusbar), the R package;
+- [jupyterlab-r-statusbar](https://github.com/r-jupyter/jupyterlab-r-statusbar), the
+  JupyterLab extension.
+
 **Progress (design only):** [jupyterlab-r-progress](https://github.com/r-jupyter/jupyterlab-r-progress)
 will show the progress of R code on the running cell and in the status bar,
 rather than as text bars in its output.
+
+**Run (design only):** code in outputs, such as cli's `{.run}` links, becomes
+clickable, with the user deciding what may run. You will need both
+[jupyter.run](https://github.com/r-jupyter/jupyter.run), the R package, and
+[jupyterlab-r-run](https://github.com/r-jupyter/jupyterlab-r-run), the
+JupyterLab extension.
 
 **Experiments:** [jupyter.widgets.base](https://github.com/r-jupyter/jupyter.widgets.base),
 [jupyter.widgets.controls](https://github.com/r-jupyter/jupyter.widgets.controls) and
