@@ -35,5 +35,6 @@ GitHub shows on https://github.com/r-jupyter. This file is public.
   `application/vnd.r-jupyter.<feature>+json`.
 - R packages use dotted names, such as `jupyter.htmlwidgets`.
 - An R package and its extension speak a versioned protocol, documented
-  in the extension's repository (for example `PROTOCOL.md` in
-  jupyterlab-r-htmlwidget).
+  in `PROTOCOL.md` in the repository of the side that defines it: the
+  extension's when the protocol serves that extension (jupyterlab-r-htmlwidget),
+  the R package's when any frontend may implement it (jupyter.notifications).

@@ -24,6 +24,15 @@ inputs back to R. You need both:
 panels, the message with cli's markup on one side and the backtrace on the
 other. It uses the error data that xeus-r sends.
 
+**Notifications:** `notify("Model fitted")` from R shows a notification in
+JupyterLab, with JupyterLab's own toasts, while the cell is still running and
+without writing to its output. You need both:
+
+- [jupyter.notifications](https://github.com/r-jupyter/jupyter.notifications), the R package that
+  sends them, and documents their protocol for any frontend;
+- [jupyterlab-r-notifications](https://github.com/r-jupyter/jupyterlab-r-notifications), the
+  JupyterLab extension that shows them.
+
 **Progress (design only):** [jupyterlab-r-progress](https://github.com/r-jupyter/jupyterlab-r-progress)
 will show the progress of R code on the running cell and in the status bar,
 rather than as text bars in its output.
