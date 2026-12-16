@@ -2,7 +2,8 @@
 
 Instructions for coding agents and contributors. This repository holds
 the profile of the r-jupyter organisation, `profile/README.md`, which
-GitHub shows on https://github.com/r-jupyter. This file is public.
+GitHub shows on https://github.com/r-jupyter, and its avatar, in
+`avatar/`. This file is public.
 
 ## The profile
 
@@ -17,6 +18,15 @@ GitHub shows on https://github.com/r-jupyter. This file is public.
   then experiments.
 - **Names nobody** for now, by decision of the owner.
 - Every change to the profile is a pull request that the owner merges.
+
+## The avatar
+
+- The eye of a peacock feather, Hera's bird, with three of Jupiter's moons
+  around it: `avatar/README.md` says why.
+- Changes only on request. It is a drawing of its own: it uses neither
+  Jupyter's logo nor R's.
+- The SVGs are the sources. Render the PNGs again after changing them, as
+  `avatar/README.md` shows; the owner uploads the new one by hand.
 
 ## Keeping it current
 
