@@ -35,5 +35,8 @@ from R. Proofs of concept.
 
 Questions and ideas: the issues of each repository, or
 [xeus-r's](https://github.com/jupyter-xeus/xeus-r/issues) for the kernel.
+New extensions, capabilities an extension needs from the kernel, and
+ideas that span several projects: the [roadmap](https://github.com/r-jupyter/roadmap).
+Extensions don't need to live here to be part of the ecosystem.
 
 _Last reviewed: December 2026._
