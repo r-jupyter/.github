@@ -5,7 +5,7 @@ R as a first-class citizen in Jupyter.
 The Jupyter kernel for R is [xeus-r](https://github.com/jupyter-xeus/xeus-r),
 in the jupyter-xeus organisation. Here are the pieces around it.
 
-Nothing here is released yet. Most of it needs xeus-r 0.12.0.
+Nothing here is released yet. Most of it needs xeus-r 1.0.0.
 
 **Extending the kernel:** [hera](https://github.com/r-jupyter/hera) gives R objects rich
 representations, publishes display data and opens comms. The kernel works
