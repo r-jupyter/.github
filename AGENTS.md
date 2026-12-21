@@ -33,7 +33,7 @@ GitHub shows on https://github.com/r-jupyter, and its avatar, in
 - Change routinely: a new repository added to its feature, or to
   experiments; a description that became false.
 - Change only on request: the thread, the grouping, who is named.
-- The line "Nothing here is released yet" goes when xeus-r 0.12.0 and the
+- The line "Nothing here is released yet" goes when xeus-r 1.0.0 and the
   first packages are released. Say then where to install them from.
 - Update "Last reviewed" at each review. Review after a release or a
   change of direction.
