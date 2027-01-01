@@ -1,13 +1,14 @@
 # The avatar
 
 The avatar of the r-jupyter organisation: the eye of a peacock feather, with
-three moons on an orbit around it.
+three hexagonal moons on an orbit around it.
 
 - **The peacock** is Hera's bird, and Juno's, Jupiter's wife. In the myth,
   Hera put the hundred eyes of Argus on its tail. [hera](https://github.com/r-jupyter/hera)
   is the package the rest of r-jupyter builds on.
-- **The moons** are Jupiter's, which gave Jupyter its name. The eye's band,
-  gold above and orange below, splits in two arcs, as orbits.
+- **The moons** are Jupiter's, which gave Jupyter its name. They are
+  hexagons, as the stickers of R packages are. The eye's band, gold above and
+  orange below, splits in two arcs, as orbits.
 
 It is a drawing of its own, not Jupyter's logo, nor R's.
 
