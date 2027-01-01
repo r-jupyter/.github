@@ -1,72 +1,65 @@
 # r-jupyter
 
-R as a first-class citizen in Jupyter.
+R as a first-class citizen in Jupyter. Our website is
+[paon.science](https://paon.science). *Paon* is French for peacock, the bird of
+Hera 🦚
 
 The Jupyter kernel for R is [xeus-r](https://github.com/jupyter-xeus/xeus-r),
 in the jupyter-xeus organisation. Here are the pieces around it.
 
-Nothing here is released yet. Most of it needs xeus-r 1.0.0.
+**[Try them in your browser](https://paon.science/demos/)**, with nothing to
+install, or [get started](https://paon.science/get-started.html) on your
+computer.
 
-**Extending the kernel:** [hera](https://github.com/r-jupyter/hera) gives R objects rich
-representations, publishes display data and opens comms. The kernel works
-without it; the packages below build on it.
+## Released
 
-**Everything at once:** [jupyter](https://github.com/r-jupyter/jupyter) attaches
-the r-jupyter packages with `library(jupyter)`, as tidyverse does, and
-`jupyter_sitrep()` says which features work in the notebook and how to install
-what is missing. [jupyterlab-r](https://github.com/r-jupyter/jupyterlab-r)
-installs every extension in one line, where JupyterLab runs. Extensions tell
-R what they support through
-[jupyterlab-frontend-capabilities](https://github.com/r-jupyter/jupyterlab-frontend-capabilities).
+[hera](https://github.com/r-jupyter/hera) 1.0.0 extends the kernel: with it, R
+packages give their objects rich representations, publish display data and open
+comms. The kernel works without it, and the features below build on it.
 
-**htmlwidgets:** leaflet maps, DT tables and other
-[htmlwidgets](https://www.htmlwidgets.org/) as live widgets that can send
-inputs back to R. You need both:
+A feature is an R package, where the kernel runs, and a JupyterLab extension,
+where JupyterLab runs. You need both, unless the table says otherwise. These are
+in version 0.1.0, and like xeus-r and hera, on conda-forge:
 
-- [jupyter.htmlwidgets](https://github.com/r-jupyter/jupyter.htmlwidgets), the R package that sends
-  them;
-- [jupyterlab-r-htmlwidget](https://github.com/r-jupyter/jupyterlab-r-htmlwidget), the JupyterLab
-  extension that renders them.
+| Feature | R package | JupyterLab extension |
+| --- | --- | --- |
+| Data frames as tables, HTML as HTML, and you choose how | [jupyter.display](https://github.com/r-jupyter/jupyter.display) | [jupyterlab-r-display](https://github.com/r-jupyter/jupyterlab-r-display), optional |
+| Errors as panels, with their causes and the backtrace | [jupyter.errors](https://github.com/r-jupyter/jupyter.errors), optional: shows the last one again | [jupyterlab-r-errors](https://github.com/r-jupyter/jupyterlab-r-errors) |
+| Notifications, while the cell is still running | [jupyter.notifications](https://github.com/r-jupyter/jupyter.notifications) | [jupyterlab-r-notifications](https://github.com/r-jupyter/jupyterlab-r-notifications) |
+| Items in the status bar | [jupyter.statusbar](https://github.com/r-jupyter/jupyter.statusbar) | [jupyterlab-r-statusbar](https://github.com/r-jupyter/jupyterlab-r-statusbar) |
+| Progress on the cell, in a notification or in the status bar | [jupyter.progress](https://github.com/r-jupyter/jupyter.progress) | [jupyterlab-r-progress](https://github.com/r-jupyter/jupyterlab-r-progress) |
 
-**Errors:** [jupyterlab-r-errors](https://github.com/r-jupyter/jupyterlab-r-errors) shows R errors as
-panels, the message with cli's markup on one side and the backtrace on the
-other. It uses the error data that xeus-r sends.
+## In development
 
-**Notifications:** `notify("Model fitted")` from R shows a notification in
-JupyterLab, with JupyterLab's own toasts, while the cell is still running and
-without writing to its output. You need both:
+Not released yet. The [preview](https://github.com/r-jupyter/preview) builds and
+runs what has been merged.
 
-- [jupyter.notifications](https://github.com/r-jupyter/jupyter.notifications), the R package that
-  sends them, and documents their protocol for any frontend;
-- [jupyterlab-r-notifications](https://github.com/r-jupyter/jupyterlab-r-notifications), the
-  JupyterLab extension that shows them.
+- **Everything at once:** [jupyter](https://github.com/r-jupyter/jupyter)
+  attaches the packages with `library(jupyter)`, and
+  [jupyterlab-r](https://github.com/r-jupyter/jupyterlab-r) installs the
+  extensions.
+- **Variables and completion:**
+  [jupyter.variables](https://github.com/r-jupyter/jupyter.variables) shows the
+  session in a panel, and
+  [jupyter.completion](https://github.com/r-jupyter/jupyter.completion)
+  completes code.
+- **Widgets:**
+  [jupyter.htmlwidgets](https://github.com/r-jupyter/jupyter.htmlwidgets) for
+  leaflet, DT and other htmlwidgets, and
+  [jupyter.widgets](https://github.com/r-jupyter/jupyter.widgets) for sliders,
+  buttons and layouts.
+- **Experiments:**
+  [jupyter.conflicted](https://github.com/r-jupyter/jupyter.conflicted) resolves
+  conflicts from the notebook, and
+  [jupyter.run](https://github.com/r-jupyter/jupyter.run) makes code in outputs
+  clickable.
 
-**Status bar:** `status_item("Fitting")` from R shows an item in JupyterLab's
-status bar, and updates it while the code runs. You need both:
+## Take part
 
-- [jupyter.statusbar](https://github.com/r-jupyter/jupyter.statusbar), the R package;
-- [jupyterlab-r-statusbar](https://github.com/r-jupyter/jupyterlab-r-statusbar), the
-  JupyterLab extension.
+Questions and ideas go to the issues of each repository, or to
+[xeus-r's](https://github.com/jupyter-xeus/xeus-r/issues) for the kernel. For
+new extensions, and ideas that span several projects, there is the
+[roadmap](https://github.com/r-jupyter/roadmap). Extensions don't need to live
+here to be part of the ecosystem.
 
-**Progress (design only):** [jupyterlab-r-progress](https://github.com/r-jupyter/jupyterlab-r-progress)
-will show the progress of R code on the running cell and in the status bar,
-rather than as text bars in its output.
-
-**Run (design only):** code in outputs, such as cli's `{.run}` links, becomes
-clickable, with the user deciding what may run. You will need both
-[jupyter.run](https://github.com/r-jupyter/jupyter.run), the R package, and
-[jupyterlab-r-run](https://github.com/r-jupyter/jupyterlab-r-run), the
-JupyterLab extension.
-
-**Experiments:** [jupyter.widgets.base](https://github.com/r-jupyter/jupyter.widgets.base),
-[jupyter.widgets.controls](https://github.com/r-jupyter/jupyter.widgets.controls) and
-[jupyter.widgets.generate](https://github.com/r-jupyter/jupyter.widgets.generate): Jupyter widgets
-from R. Proofs of concept.
-
-Questions and ideas: the issues of each repository, or
-[xeus-r's](https://github.com/jupyter-xeus/xeus-r/issues) for the kernel.
-New extensions, capabilities an extension needs from the kernel, and
-ideas that span several projects: the [roadmap](https://github.com/r-jupyter/roadmap).
-Extensions don't need to live here to be part of the ecosystem.
-
-_Last reviewed: December 2026._
+_Last reviewed: January 2027._
